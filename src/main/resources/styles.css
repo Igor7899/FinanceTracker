@@ -1,0 +1,216 @@
+/*
+ * Глобальні стилі для кореневого елементу
+ */
+.root {
+    -fx-font-family: "Segoe UI", "Open Sans", sans-serif;
+    -fx-base: #f4f4f4; /* Світло-сірий фон */
+    -fx-background: #ffffff;
+}
+
+/*
+ * Загальний вигляд кнопок
+ */
+.button {
+    -fx-background-color: #007bff; /* Синій */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 15px;
+}
+
+.button:hover {
+    -fx-background-color: #0056b3; /* Темніший синій при наведенні */
+    -fx-cursor: hand;
+}
+
+.button:pressed {
+    -fx-background-color: #004085;
+}
+
+/* Стиль для кнопки видалення */
+#removeButton {
+    -fx-background-color: #dc3545; /* Червоний */
+}
+
+#removeButton:hover {
+    -fx-background-color: #c82333; /* Темніший червоний */
+}
+
+/*
+ * Заголовки розділів
+ */
+.title-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-padding: 0 0 10px 0;
+}
+
+/*
+ * Поля вводу (TextField, DatePicker)
+ */
+.text-field, .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 3px;
+    -fx-padding: 5px;
+}
+
+.text-field:focused, .date-picker:focused {
+    -fx-border-color: #007bff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.2), 5, 0, 0, 0);
+}
+
+/*
+ * Панель форми додавання транзакцій
+ */
+#addFormPane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px;
+    -fx-spacing: 12px;
+}
+
+/*
+ * Таблиця транзакцій
+ */
+.table-view {
+    -fx-background-color: transparent; /* Щоб фон кореня був видимий */
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-padding: 5px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #007bff; /* Синій фон для заголовків колонок */
+    -fx-background-radius: 5px 5px 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 35px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-border-color: transparent; /* Прибираємо межі між комірками */
+    -fx-padding: 8px 10px;
+}
+
+/* Стилі для рядків таблиці */
+.table-row-cell:odd {
+    -fx-background-color: #f8f8f8; /* Світло-сірі непарні рядки */
+}
+
+.table-row-cell:even {
+    -fx-background-color: #ffffff; /* Білі парні рядки */
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #add8e6; /* Світло-синій при виборі */
+    -fx-text-fill: #333333;
+}
+
+/*
+ * Панель статистики
+ */
+#statisticsPane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px;
+    -fx-spacing: 15px;
+}
+
+#balancePane {
+    -fx-background-color: #e9ecef; /* Дуже світло-сірий */
+    -fx-padding: 20px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #ced4da;
+    -fx-border-width: 1px;
+}
+
+#balanceTitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #555555;
+}
+
+#balanceLabel {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333; /* Колір буде змінений кодом для +/- */
+}
+
+#incomeLabel, #expenseLabel {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/*
+ * Діаграма PieChart
+ */
+.pie-chart {
+    -fx-padding: 10px;
+}
+
+.chart-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* Загальні стилі для легенди PieChart */
+.chart-legend {
+    -fx-background-color: #f8f9fa; /* Світліший фон легенди */
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #495057;
+}
+
+/* Стилі для секцій діаграми (приклад) */
+.data0.chart-pie { -fx-pie-color: #4CAF50; } /* Зелений */
+.data1.chart-pie { -fx-pie-color: #FFC107; } /* Жовтий */
+.data2.chart-pie { -fx-pie-color: #007bff; } /* Синій */
+.data3.chart-pie { -fx-pie-color: #dc3545; } /* Червоний */
+.data4.chart-pie { -fx-pie-color: #6f42c1; } /* Фіолетовий */
+.data5.chart-pie { -fx-pie-color: #20c997; } /* Бірюзовий */
+.data6.chart-pie { -fx-pie-color: #fd7e14; } /* Помаранчевий */
+/* Можна додати більше dataX.chart-pie для більшої кількості категорій */
+
+/* Меню */
+.menu-bar {
+    -fx-background-color: #343a40; /* Темно-сірий фон меню */
+}
+
+.menu .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.menu-item .label {
+    -fx-text-fill: #333333;
+}
+
+.menu-item:focused {
+    -fx-background-color: #007bff;
+    -fx-text-fill: white;
+}
+
+.context-menu {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-background-radius: 3px;
+    -fx-padding: 5px 0;
+}
